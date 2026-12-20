@@ -1,0 +1,34 @@
+# Module load order for lynx (gs201), modules from RR vendor_dlkm, kernel 6.1.162-android14-11-maybe-dirty
+on early-init
+    insmod /vendor/lib/modules/bbd_pps_gpio.ko
+    insmod /vendor/lib/modules/cl_dsp-core.ko
+    insmod /vendor/lib/modules/focal_touch.ko
+    insmod /vendor/lib/modules/goodix_brl_touch.ko
+    insmod /vendor/lib/modules/goog_touch_interface.ko
+    insmod /vendor/lib/modules/gs-panel.ko
+    insmod /vendor/lib/modules/panel-common.ko
+    insmod /vendor/lib/modules/panel-samsung-s6e3fc5.ko
+    insmod /vendor/lib/modules/heatmap.ko
+    insmod /vendor/lib/modules/touch_bus_negotiator.ko
+    insmod /vendor/lib/modules/touch_offload.ko
+    insmod /vendor/lib/modules/fps_touch_handler.ko
+    insmod /vendor/lib/modules/goodixfp.ko
+    insmod /vendor/lib/modules/stmvl53l1.ko
+    insmod /vendor/lib/modules/lwis.ko
+    insmod /vendor/lib/modules/libarc4.ko
+    insmod /vendor/lib/modules/max77759-charger.ko
+    insmod /vendor/lib/modules/max77759_contaminant.ko
+    insmod /vendor/lib/modules/max77759_helper.ko
+    insmod /vendor/lib/modules/bc_max77759.ko
+    insmod /vendor/lib/modules/tcpci_max77759.ko
+    insmod /vendor/lib/modules/google_tcpci_shim.ko
+    insmod /vendor/lib/modules/rt9471_charger.ko
+    insmod /vendor/lib/modules/pinctrl-slg51000.ko
+    insmod /vendor/lib/modules/pinctrl-slg51002.ko
+    insmod /vendor/lib/modules/slg51000-regulator.ko
+    insmod /vendor/lib/modules/slg51002-regulator.ko
+    insmod /vendor/lib/modules/usb_f_etr_miu.ko
+    insmod /vendor/lib/modules/cs40l26-core.ko
+    insmod /vendor/lib/modules/cs40l26-i2c.ko
+    insmod /vendor/lib/modules/rfkill.ko
+    insmod /vendor/lib/modules/cfg80211.ko
